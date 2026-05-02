@@ -2,6 +2,10 @@
 
 A small project that renders the Mandelbrot set using a mix of C++ and assembly.
 
+<img width="7114" height="6719" alt="out" src="https://github.com/user-attachments/assets/1e4e6fa5-f2fa-477e-b473-f2d47ba46081" />
+
+
+
 ## Repository
 
 - Source: main.cpp
