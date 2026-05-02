@@ -79,11 +79,11 @@ uint64_t render_cpp(int64_t W, int64_t H, uint8_t *pBuffer,
 
 // Select A vs. B here.
 
-//#define RENDER render
-#define RENDER render_cpp
+#define RENDER render
+//#define RENDER render_cpp
 
 // Image size.
-int64_t g_w{1000}, g_h{1000}; // Default size is 512x512, but can be modified via command line args (see main()).
+int64_t g_w{10000}, g_h{10000}; // Default size is 512x512, but can be modified via command line args (see main()).
 
 // Midpoint of the currently displayed area.
 int64_t g_x = 0LL >> 59; // Q5.59, range [-16, 16)
